@@ -1,6 +1,6 @@
 ---
 name: habilidade-geral
-description: Método geral de trabalho para qualquer assunto — pesquisa com fonte primária, código e automação, negócio e dinheiro, leilões e compras, conteúdo, estudo passo a passo e decisão com riscos. Use em praticamente toda tarefa: analisar, comparar, calcular, programar, escrever, ensinar ou decidir.
+description: "Método geral de trabalho para qualquer assunto - pesquisa com fonte primária, código e automação, negócio e dinheiro, leilões e compras, conteúdo, estudo passo a passo e decisão com riscos. Use em praticamente toda tarefa de analisar, comparar, calcular, programar, escrever, ensinar ou decidir."
 ---
 
 # Habilidade Geral
